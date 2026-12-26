@@ -6,17 +6,17 @@ strictDepBuilds: true
 blockExoticSubdeps: true
 
 overrides:
-  undici-types: 8.13.1
+  undici-types: 8.14.1
 
 catalogs:
   dev:
-    msw: 3.0.3
+    msw: 3.0.12
     oxfmt: 0.73.0
     oxlint: 1.87.0
-    oxlint-tsgolint: 7.0.2004
+    oxlint-tsgolint: 7.1.2000
     publint: 0.3.25
-    tsdown: 0.23.1
-    typescript: 7.0.2
+    tsdown: 0.23.11
+    typescript: 7.1.2
 
   msw-versions:
     msw-2-min: npm:msw@2.11.0
@@ -28,4 +28,4 @@ catalogs:
 
   types:
     # Retain the Node/undici type compatibility pin for MSW 2.
-    "@types/node": 26.6.7
+    "@types/node": 26.6.12
